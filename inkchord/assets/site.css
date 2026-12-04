@@ -223,7 +223,7 @@ code{font:500 .86em/1.4 var(--mono);background:var(--surface2);border:1px solid 
 .priv-ic{display:grid;place-items:center;width:56px;height:56px;border-radius:18px;background:var(--secondary);color:#2B2545;margin-bottom:16px}
 .priv h2{font-size:clamp(1.7rem,3vw,2.4rem)}
 .priv-links{list-style:none;display:grid;gap:8px;margin-top:18px;font-weight:800}
-/* legal links per platform: "Privacy Policy  iOS · Android" (ID-071, same pattern as the Prompta footer) */
+/* legal links per platform: label, then one link per store (ID-071, same pattern as the Prompta footer) */
 .lp{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
 .pair{color:var(--muted);font-weight:700;white-space:nowrap}
 .pair a{font-weight:800}

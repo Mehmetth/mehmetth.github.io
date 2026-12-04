@@ -24,9 +24,10 @@
     return known(q)||known(store(KEY))||fromBrowser()||"en";
   }
   function meta(sel,attr,val){var el=d.querySelector(sel);if(el)el.setAttribute(attr,val)}
+  /* T.root: "../" on pages in a sub-folder (ios/index.html); T.ldir: the iOS pages' own language files (ID-109) */
   function load(code){
     if(cache[code]) return Promise.resolve(cache[code]);
-    return fetch("assets/lang/"+code+".json?v="+T.v).then(function(r){if(!r.ok)throw new Error(code+" "+r.status);return r.json()}).then(function(j){cache[code]=j;return j});
+    return fetch((T.root||"")+(T.ldir||"assets/lang/")+code+".json?v="+T.v).then(function(r){if(!r.ok)throw new Error(code+" "+r.status);return r.json()}).then(function(j){cache[code]=j;return j});
   }
   function withLang(href,code){
     if(!href||/^(mailto:|https?:|#)/.test(href)) return href;
