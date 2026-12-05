@@ -20,3 +20,6 @@
 .tr-help strong{color:var(--ink)}
 .doc code{font-size:14px;background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
 .doc .note{margin-top:8px}
+/* App Store button before release: a calm, non-clickable state (no 404 link). */
+.btn-soon{background:var(--surface-2);color:var(--ink);border-color:var(--line-2);cursor:default}
+.btn-soon:hover{background:var(--surface-2)}
