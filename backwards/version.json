@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-07T00:00:00Z",
+  "android": {
+    "latestVersionCode": 10000,
+    "latestVersionName": "1.0.0",
+    "minSupportedVersionCode": 0,
+    "force": {
+      "enabled": false,
+      "reason": null,
+      "message": {
+        "en": "This version of Backwards is no longer supported. Update to keep recording, reversing and sharing.",
+        "tr": "Backwards'ın bu sürümü artık desteklenmiyor. Kaydetmeye, ters çevirmeye ve paylaşmaya devam etmek için güncelle."
+      }
+    },
+    "soft": {
+      "enabled": false,
+      "minVersionCodeToShow": 0,
+      "maxVersionCodeToShow": 9999,
+      "snoozeHours": 72,
+      "maxShowsPerVersion": 3,
+      "highlights": {
+        "en": [
+          "New challenge pack",
+          "Faster video export",
+          "Bug fixes"
+        ],
+        "tr": [
+          "Yeni challenge paketi",
+          "Daha hızlı video dışa aktarma",
+          "Hata düzeltmeleri"
+        ]
+      }
+    },
+    "killSwitch": {
+      "ads": false,
+      "videoExport": false,
+      "challengeScoring": false
+    }
+  }
+}
