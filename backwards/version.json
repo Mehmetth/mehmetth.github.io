@@ -1,10 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-07T00:00:00Z",
+  "updatedAt": "2026-12-08T00:00:00Z",
   "android": {
-    "latestVersionCode": 10000,
-    "latestVersionName": "1.0.0",
+    "latestVersionCode": 11,
+    "latestVersionName": "1.0.11",
     "minSupportedVersionCode": 0,
+    "minSupportedVersionName": "",
     "force": {
       "enabled": false,
       "reason": null,
@@ -14,21 +15,23 @@
       }
     },
     "soft": {
-      "enabled": false,
+      "enabled": true,
       "minVersionCodeToShow": 0,
-      "maxVersionCodeToShow": 9999,
+      "maxVersionCodeToShow": 10,
+      "minVersionNameToShow": "",
+      "maxVersionNameToShow": "",
       "snoozeHours": 72,
       "maxShowsPerVersion": 3,
       "highlights": {
         "en": [
-          "New challenge pack",
-          "Faster video export",
-          "Bug fixes"
+          "Layout fixes for large text sizes",
+          "Rewarded unlocks are more reliable",
+          "Stability improvements"
         ],
         "tr": [
-          "Yeni challenge paketi",
-          "Daha hızlı video dışa aktarma",
-          "Hata düzeltmeleri"
+          "Büyük yazı boyutunda düzen düzeltmeleri",
+          "Ödüllü kilit açma daha güvenilir",
+          "Kararlılık iyileştirmeleri"
         ]
       }
     },
