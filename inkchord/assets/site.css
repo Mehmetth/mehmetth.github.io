@@ -76,7 +76,10 @@ code{font:500 .86em/1.4 var(--mono);background:var(--surface2);border:1px solid 
 .store span{display:flex;flex-direction:column;line-height:1.1;text-align:start}
 .store small{font-size:.68rem;letter-spacing:.08em;font-weight:700;opacity:.85}
 .store b{font-size:1.28rem;font-weight:800}
-.stores{display:flex;flex-wrap:wrap;gap:14px}
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+/* Apple's badge artwork stays unmodified: no shadow, tint or crop */
+.as-badge{display:inline-flex;border-radius:10px}
+.as-badge img{display:block;height:58px;width:auto}
 
 /* header */
 .top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
@@ -303,7 +306,8 @@ code{font:500 .86em/1.4 var(--mono);background:var(--surface2);border:1px solid 
   body{font-size:1rem}
   .top-in{gap:8px;min-height:62px}
   .brand span{display:none}
-  .cta-top{padding:8px 12px;font-size:.85rem}
+  .brand{flex:none}
+  .cta-top{padding:8px 12px;font-size:.85rem;flex:0 1 auto;min-width:0;white-space:normal;line-height:1.15;text-align:center}
   .menu summary{padding:0 10px}
   .menu ul{grid-template-columns:1fr 1fr;position:fixed;inset-inline:12px;top:70px}
   .extras ul{grid-template-columns:1fr}
@@ -312,6 +316,7 @@ code{font:500 .86em/1.4 var(--mono);background:var(--surface2);border:1px solid 
   .cmp th,.cmp td{padding:12px 12px}
   .scene-nav .round{display:none}
 }
+@media (max-width:380px){.cta-top{padding:8px 9px;font-size:.78rem}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
   .ink path,.track-demo path{stroke-dashoffset:0}

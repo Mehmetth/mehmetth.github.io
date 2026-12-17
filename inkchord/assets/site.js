@@ -81,6 +81,9 @@
   function decorate(){
     /* keep the chosen language on links between this site's pages */
     [].forEach.call(d.querySelectorAll("a[data-keep]"),function(a){a.setAttribute("href",withLang(a.getAttribute("href"),cur))});
+    /* ID-120: "Get the app" opens the App Store on iPhone and iPad (iPadOS reports itself as a Mac with touch) */
+    var ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+    if(ios)[].forEach.call(d.querySelectorAll("a[data-ios]"),function(a){a.href=a.getAttribute("data-ios")});
     onScroll();
     setTheme(root.getAttribute("data-theme")||"light",false);
     var menus=[].slice.call(d.querySelectorAll("details.menu"));
