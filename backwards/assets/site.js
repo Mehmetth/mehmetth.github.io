@@ -27,7 +27,7 @@
   function meta(sel,attr,val){var el=d.querySelector(sel);if(el)el.setAttribute(attr,val)}
   function load(code){
     if(cache[code]) return Promise.resolve(cache[code]);
-    return fetch("assets/lang/"+T.kind+"/"+code+".json?v="+T.v).then(function(r){if(!r.ok)throw new Error(code+" "+r.status);return r.json()}).then(function(j){cache[code]=j;return j});
+    return fetch(T.root+"assets/lang/"+T.kind+"/"+code+".json?v="+T.v).then(function(r){if(!r.ok)throw new Error(code+" "+r.status);return r.json()}).then(function(j){cache[code]=j;return j});
   }
   function withLang(href,code){
     if(!href||/^(mailto:|https?:|#)/.test(href)) return href;
