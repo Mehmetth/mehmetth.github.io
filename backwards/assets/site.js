@@ -45,7 +45,8 @@
     meta('meta[property="og:locale"]',"content",T.langs[code].og);
     var url=T.base+T.page+(code==="en"?"":"?lang="+code);
     meta('link[rel="canonical"]',"href",url); meta('meta[property="og:url"]',"content",url);
-    meta('meta[property="og:image"]',"content",T.base+"assets/og/"+code+".jpg"); meta('meta[name="twitter:image"]',"content",T.base+"assets/og/"+code+".jpg");
+    var og=T.base+"assets/"+(T.og||"og")+"/"+code+".jpg"; /* the iPhone and iPad pages have their own share picture */
+    meta('meta[property="og:image"]',"content",og); meta('meta[name="twitter:image"]',"content",og);
     [].forEach.call(d.querySelectorAll('script[type="application/ld+json"]'),function(s,i){if(frag.ld[i])s.textContent=JSON.stringify(frag.ld[i])});
     d.getElementById("app").innerHTML=frag.body;
     cur=code;
