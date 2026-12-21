@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-08T00:00:00Z",
+  "updatedAt": "2026-12-21T00:00:00Z",
   "android": {
-    "latestVersionCode": 12,
+    "latestVersionCode": 14,
     "latestVersionName": "1.0.0",
     "minSupportedVersionCode": 0,
     "minSupportedVersionName": "",
@@ -17,7 +17,7 @@
     "soft": {
       "enabled": false,
       "minVersionCodeToShow": 0,
-      "maxVersionCodeToShow": 11,
+      "maxVersionCodeToShow": 13,
       "minVersionNameToShow": "",
       "maxVersionNameToShow": "",
       "snoozeHours": 72,
