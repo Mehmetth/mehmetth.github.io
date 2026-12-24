@@ -42,25 +42,26 @@
 <header>
   <div class="brand">Prompta</div>
   <h1>Delete your data</h1>
-  <p class="muted">Prompta for Android (<code>com.durusoft.teleprompter.script</code>) · Developer: DuruSoft · Last updated: 25 September 2026</p>
+  <p class="muted">Prompta for Android (<code>com.durusoft.teleprompter.script</code>) · Developer: DuruSoft · Last updated: 24 December 2026</p>
 </header>
 
 <section>
   <div class="summary">
     <strong>In short</strong>
     <ul>
-      <li>Prompta has no accounts. Your scripts, settings and recording list are stored only on your phone, and you can delete them yourself at any time.</li>
-      <li>The only data kept outside your phone because of Prompta is your subscription record (if you bought Premium). To delete it, email us — we complete the request within 30 days.</li>
+      <li>Prompta has no accounts. Your scripts, settings and recording list are stored on your phone (and in your phone's Google backup, if it is on), and you can delete them yourself at any time.</li>
+      <li>If you bought Premium, a subscription record is kept outside your phone. To delete it, email us — we complete the request within 30 days.</li>
+      <li>Usage measurements and crash reports are linked only to random identifiers, never to your name, email or scripts. Firebase deletes them automatically.</li>
     </ul>
   </div>
 
   <h2>1. Data on your phone — delete it yourself</h2>
-  <p>Scripts, their earlier versions, folders, the recording list and your preferences never leave your phone. To delete them:</p>
+  <p>Scripts, their earlier versions, folders, the recording list and your preferences are stored on your phone and never sent to us. To delete them:</p>
   <ol>
     <li>Open Prompta and go to <strong>Settings › Data &amp; privacy</strong> (in the app: <em>Ayarlar › Veri ve gizlilik</em>).</li>
     <li>Tap <strong>Delete my data</strong> (<em>Verilerimi sil</em>) and confirm.</li>
   </ol>
-  <p>Deletion is immediate and cannot be undone. Uninstalling the app also deletes all of this data. Videos you recorded are saved in your phone's gallery (<code>Movies/Prompta</code>); the app does not delete them — remove them with your gallery app.</p>
+  <p>Deletion is immediate and cannot be undone. Uninstalling the app also deletes all of this data. If your phone's Google backup is on, a copy of your scripts and settings may also be in that backup; Google manages it, and you can delete it in your Google account (Google Drive › Backups) or turn backup off in your phone's settings. Videos you recorded are saved in your phone's gallery (<code>Movies/Prompta</code>); the app does not delete them — remove them with your gallery app.</p>
 
   <h2>2. Subscription records — request deletion by email</h2>
   <p>If you bought Prompta Premium, a record of the purchase is kept by RevenueCat, the service we use to verify subscriptions. It contains a random, anonymous app user ID and your purchase details (product, dates, status, purchase token). It is not linked to your name or email.</p>
@@ -74,8 +75,15 @@
   <h2>3. Advertising data</h2>
   <p>In the free version, Google AdMob may process your device's advertising ID and related data to show ads (see the <a href="https://mehmetth.github.io/prompta-privacy-policy.html">Privacy Policy</a>, section 7). We do not store this data. You can reset or delete your advertising ID at any time in your phone's settings (<em>Settings › Privacy › Ads</em> or <em>Google › Ads</em>, depending on the device).</p>
 
-  <h2>4. Voice commands</h2>
-  <p>If you turn on voice commands, speech is processed by the Google speech recognition service on your phone only to detect a command. Prompta does not store or upload this audio or text, so there is nothing for us to delete.</p>
+  <h2>4. Usage measurements and crash reports</h2>
+  <p>Prompta uses Firebase Analytics and Crashlytics (Google) and, if analytics is allowed, RevenueCat's Premium screen measurement (see the <a href="https://mehmetth.github.io/prompta-privacy-policy.html">Privacy Policy</a>, sections 6 and 7). They never receive your scripts, their titles, file names, videos or voice.</p>
+  <ul>
+    <li><strong>Firebase:</strong> Analytics data is deleted automatically after up to 14 months and crash reports after up to 90 days. <strong>Delete my data</strong> in the app also resets the Analytics identifier on your device, so new data is not linked to the old data.</li>
+    <li><strong>RevenueCat:</strong> Premium screen views are linked to the same random app user ID as purchases. If you bought Premium, we delete that ID's record when you send the request in section 2. If you did not, we have no way to tell which random ID is yours.</li>
+  </ul>
+
+  <h2>5. Voice commands and word tracking</h2>
+  <p>If you use voice commands or word tracking, speech is processed by the Google speech recognition service on your phone only to detect a command or find your place in the script. Prompta does not store or upload this audio or text, so there is nothing for us to delete.</p>
 
   <p class="muted">Questions: <a href="mailto:duru.sofft@gmail.com">duru.sofft@gmail.com</a> · <a href="https://mehmetth.github.io/prompta-privacy-policy.html">Privacy Policy</a></p>
 </section>

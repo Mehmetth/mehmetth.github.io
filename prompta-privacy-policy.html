@@ -42,7 +42,7 @@
 <header>
   <div class="brand">Prompta</div>
   <h1>Privacy Policy</h1>
-  <p class="muted">Effective date: 24 September 2026 · Last updated: 10 December 2026 (rewarded-ad and full-screen-ad rules, sharing to Prompta and reminders updated to app version 1.0.4) · Applies to the Prompta app for Android (<code>com.durusoft.teleprompter.script</code>)</p>
+  <p class="muted">Effective date: 24 September 2026 · Last updated: 24 December 2026 (updated to app version 1.0.6: Premium screen measurement, microphone choice, volume keys in the floating window) · Applies to the Prompta app for Android (<code>com.durusoft.teleprompter.script</code>)</p>
 </header>
 
 <section>
@@ -53,7 +53,7 @@
       <li>The camera and microphone are used while you record, and the microphone also for voice scrolling, voice commands and word tracking when you choose them. Videos are saved to your device's gallery and are never uploaded by us.</li>
       <li>Voice commands and word tracking are optional. When you use them, the microphone listens while the reading screen is open and your speech is processed by the Google speech recognition service on your phone.</li>
       <li>We use Firebase Analytics and Crashlytics to learn which steps work and to fix crashes. They never receive your scripts, their titles, or your videos. The free version shows a limited number of ads (Google AdMob); Premium has no ads.</li>
-      <li>If you buy Premium, Google Play processes the payment and RevenueCat verifies your subscription.</li>
+      <li>Google Play processes Premium payments. RevenueCat verifies subscriptions and, if analytics is allowed, measures how often the Premium screen is shown.</li>
     </ul>
   </div>
 
@@ -74,11 +74,14 @@
   <p>Prompta supports Android's built-in backup. If backup is turned on in your phone's settings, your scripts and settings (and the subscription record kept by RevenueCat on your device) are included in your phone's backup, which is stored in your Google account by Google and can be restored when you set up a new phone. We have no access to this backup. The recording list is not carried over to a new phone; your videos stay in your phone's gallery. You can turn backup off, or delete it, in your phone's or Google account's settings.</p>
 
   <h2>3. Camera and microphone</h2>
-  <p>Prompta asks for camera and microphone access so that you can record video while reading your script. They are used only while the recording screen is open and a recording is being prepared or made. The resulting video is saved to your device's gallery (<code>Movies/Prompta</code>). We do not receive, upload or analyse your video or audio. While a recording is running, the app shows a notification so that you always know the camera and microphone are in use.</p>
+  <p>Prompta asks for camera and microphone access so that you can record video while reading your script. The camera is used only while the recording screen is open or a recording is running. The microphone is used while a recording is being made and, if you choose them, for voice scrolling, voice commands and word tracking (described below). It can be the microphone in your device or one you connect by cable, USB or Bluetooth. The resulting video is saved to your device's gallery (<code>Movies/Prompta</code>). We do not receive, upload or analyse your video or audio. While a recording is running, the app shows a notification so that you always know the camera and microphone are in use.</p>
   <p>You can use the app without these permissions in the camera-free "text mode", and you can withdraw them at any time in your device settings.</p>
 
+  <h3>Voice scrolling (optional)</h3>
+  <p>In the "Voice" mode, the script moves while you speak. To do this, the app measures only how loud the sound is, on your device, while you are recording or while the script is playing in the camera-free text mode. It does not recognise words, and this measurement is not stored or sent anywhere.</p>
+
   <h3>Voice commands and word tracking (optional)</h3>
-  <p>On Android 13 and later you can turn on voice commands in <em>Settings › Remote control</em> to control the script with short spoken phrases such as "devam et" or "dur". Premium users can also choose the "Kelime" (word tracking) mode, in which the script follows the words you read. While either is in use and the reading screen is open, the app listens to the microphone and passes the audio to the speech recognition service provided by Google on your phone. Depending on your device and settings, Google may process this audio on the device or on its servers; Google's handling of it is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Prompta only uses the recognised text to detect a command or to find your place in the script, and then discards it: we do not store, upload or analyse this audio or text ourselves. Listening stops as soon as you leave the reading screen, pause, or the app goes to the background, and you can turn voice commands off or choose another mode at any time.</p>
+  <p>On Android 13 and later you can turn on voice commands in <em>Settings › Remote control</em> to control the script with short spoken phrases such as "continue" or "stop". You can also choose the "Word" mode (word tracking), in which the script follows the words you read; it is part of Premium, and the free version lets you try it. While either is in use and the reading screen is open, the app listens to the microphone and passes the audio to the speech recognition service provided by Google on your phone. Depending on your device and settings, Google may process this audio on the device or on its servers; Google's handling of it is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Prompta only uses the recognised text to detect a command or to find your place in the script, and then discards it: we do not store, upload or analyse this audio or text ourselves. Listening stops as soon as you leave the reading screen, pause, or the app goes to the background, and you can turn voice commands off or choose another mode at any time.</p>
 
   <h2>4. Files and clipboard</h2>
   <p>When you choose to import a script, the app reads only the file you pick (TXT, Markdown, Word or PDF) or, if you tap "Paste from clipboard", the text currently in your clipboard. You can also share text or a PDF file to Prompta from another app with the system "Share" sheet; only what you share is read. The text is saved on your device as a script. The clipboard is never read unless you ask for it.</p>
@@ -93,16 +96,18 @@
   <p>If you turn on the recording reminder in Settings, or start a free trial, the app schedules notifications on your device (for example a reminder before a trial ends). They are created and shown by your device only; no reminder data is sent to us. You can turn notifications off at any time in the app or in your device settings.</p>
 
   <h2>5. Keyboards, remotes and pedals</h2>
-  <p>If you connect a Bluetooth keyboard, presentation remote or foot pedal, or use your phone's volume buttons, the app reacts to the keys you press on the teleprompter screens. It does not record, store or send these key presses.</p>
+  <p>If you connect a Bluetooth keyboard, presentation remote or foot pedal, or use your phone's volume buttons, the app reacts to the keys you press on the teleprompter screens. If you turn on "Volume keys in the floating window", it also reacts to the volume buttons while that window is open over other apps. It does not record, store or send these key presses.</p>
 
   <h2>6. Purchases (Prompta Premium)</h2>
   <p>Payments are processed by <strong>Google Play</strong>; we never see your card or payment details. To confirm that your subscription is active, the app uses <strong>RevenueCat</strong> (RevenueCat, Inc.), a subscription management service. RevenueCat processes:</p>
   <ul>
     <li>a random, anonymous app user ID created by the app (it is not linked to your name or email);</li>
     <li>your purchase and subscription records from Google Play (product, dates, status, purchase token);</li>
+    <li>when you start a purchase, which part of the app the Premium screen was opened from;</li>
+    <li>if analytics is allowed, that the Premium screen was shown, when, which part of the app it was opened from and which offer it displayed;</li>
     <li>basic technical data sent with network requests, such as app version, operating system version, device language/country and IP address.</li>
   </ul>
-  <p>This data is used only to provide and restore your purchases and to prevent fraud. See <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat's Privacy Policy</a> and <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. For help with a purchase, contact us from the app (Settings › Help &amp; feedback) and include your Google Play order number.</p>
+  <p>Purchase data is used to provide and restore your purchases, to prevent fraud and to see which Premium screen a purchase came from. Premium screen views are used only to measure how that screen performs. They follow the same choice as Firebase Analytics (section 7): where consent is required, they are not sent unless you allow it in Google's consent tool. RevenueCat never receives your scripts, their titles, file names, videos or voice. See <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat's Privacy Policy</a> and <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. For help with a purchase, contact us from the app (Settings › Help &amp; feedback) and include your Google Play order number.</p>
 
   <h2>7. Optional ads (Google AdMob)</h2>
   <p>The free version shows ads in a few limited places, and <strong>never during reading, recording or sharing</strong>:</p>
@@ -126,13 +131,13 @@
   <p>When the app starts, it downloads a small public file (<code>https://mehmetth.github.io/version.json</code>) that lists the latest version number, so it can tell you when an update is available on Google Play. No personal data, identifier or content is sent with this request. As with any web request, the hosting service (GitHub) receives your IP address and basic technical information; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
 
   <h3>Analytics and crash reports (Firebase)</h3>
-  <p>To understand whether the app works and to fix problems, Prompta uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (Google LLC / Google Ireland Limited). They may process: a random app-instance identifier; app version, device model, operating system version, language and approximate country; how the app is used in general terms (onboarding steps, whether a permission was granted, whether the Premium screen was opened or closed and which plan was tapped, whether a script was created, whether a recording started, finished or failed and how long it was, whether a rewarded ad was shown); and, after a crash, technical crash details.</p>
+  <p>To understand whether the app works and to fix problems, Prompta uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (Google LLC / Google Ireland Limited). They may process: a random app-instance identifier; app version, device model, operating system version, language and approximate country; how the app is used in general terms (onboarding steps, whether a permission was granted, whether the Premium screen was opened or closed and which plan was tapped, whether a script was created and whether it contained text, whether the free script length limit was reached, whether a recording started, finished or failed and how long it was, whether a rewarded ad was offered, shown or completed, whether the share sheet was opened for a video); and, after a crash or an internal error, technical details about it.</p>
   <p><strong>They never receive the text or title of your scripts, file names, your videos or your voice.</strong> Firebase Analytics is not used for advertising and does not collect your advertising ID. Where consent is required (for example in the EEA, the UK and Switzerland), Analytics storage stays off until you allow it in Google's consent tool. Crash reports are kept for up to 90 days and Analytics data for up to 14 months. "Delete my data" in the app also resets the Analytics identifier on your device. See <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a>.</p>
 
   <h2>8. What we do not do</h2>
   <ul>
     <li>We do not require or offer accounts or sign-in.</li>
-    <li>Apart from Google AdMob (section 7) and Firebase Analytics and Crashlytics (described above), we do not use analytics, crash-reporting, advertising or tracking SDKs. We do not use Firebase Analytics for advertising.</li>
+    <li>Apart from Google AdMob and Firebase Analytics and Crashlytics (section 7) and RevenueCat's Premium screen measurement (section 6), we do not use analytics, crash-reporting, advertising or tracking SDKs. We do not use Firebase Analytics for advertising.</li>
     <li>We do not sell or rent your personal data.</li>
     <li>Content leaves your device only when you choose to share it (for example with the system "Share" sheet).</li>
   </ul>
