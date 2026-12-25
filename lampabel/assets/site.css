@@ -179,7 +179,6 @@ a.btn:active{transform:translateY(4px);box-shadow:inset 0 2px 0 #fff0c4,0 1px 0 
 .foot a{text-decoration:none}
 .foot a:hover{text-decoration:underline}
 .foot p{margin-top:12px;font-size:1rem}
-.foot small{font-size:.9375rem;opacity:.85}
 .copy{grid-column:1/-1;padding-top:22px;border-top:2px solid #ffffff1a}
 
 /* yasal sayfalar */
@@ -190,7 +189,7 @@ a.btn:active{transform:translateY(4px);box-shadow:inset 0 2px 0 #fff0c4,0 1px 0 
 .toc a{text-decoration:none;font-weight:700;color:var(--soft)}
 .toc a:hover{text-decoration:underline}
 .doc{max-width:74ch;overflow-wrap:break-word}
-.doc h1{font-size:clamp(2.25rem,5vw,3.75rem);margin-bottom:18px}
+.doc h1{font-size:min(clamp(2.25rem,5vw,3.75rem),8vw);margin-bottom:18px}
 .doc h2{font-size:1.625rem;letter-spacing:-.01em;margin:52px 0 12px;scroll-margin-top:24px}
 .doc :is(p,ul,ol,.table)+:is(p,ul,ol,.table),.doc h3+*{margin-top:14px}
 .doc h3{margin-top:26px}
