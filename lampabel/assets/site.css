@@ -48,6 +48,14 @@ p{text-wrap:pretty}
 .btn{display:inline-block;padding:15px 26px 17px;border-radius:20px;font-weight:800;font-size:1.125rem;text-decoration:none;color:var(--ink);background:linear-gradient(#f8cf7c,var(--honey) 45%,#dfa540);box-shadow:inset 0 2px 0 #fff0c4,0 5px 0 #b87c25,0 14px 22px #3a1f1440}
 a.btn:hover{filter:brightness(1.05)}
 a.btn:active{transform:translateY(4px);box-shadow:inset 0 2px 0 #fff0c4,0 1px 0 #b87c25}
+.kisa{display:none}
+.dl{padding:8px 18px 10px;border-radius:15px;font-size:1rem;white-space:nowrap;box-shadow:inset 0 2px 0 #fff0c4,0 4px 0 #b87c25}
+.play{display:inline-flex;align-items:center;gap:13px;min-height:64px;padding:8px 22px 8px 17px;border-radius:14px;border:1px solid #a6a6a6;background:#000;color:#fff;text-align:left;text-decoration:none}
+.play svg{width:31px;height:31px;flex:none}
+.play span{display:grid;gap:2px;line-height:1.1;white-space:nowrap}
+.play small{font-size:.8125rem;font-weight:700;letter-spacing:.02em}
+.play b{font-size:1.5rem;font-weight:800;letter-spacing:-.01em}
+a.play:hover{background:#262626}
 .soon::before{content:"";display:inline-block;width:11px;height:11px;margin-right:12px;border-radius:50%;background:var(--terra)}
 
 /* giris: ip cekilince oda toplanir ve aydinlanir */
@@ -212,6 +220,11 @@ code{font:600 .92em ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:an
   .room{scroll-snap-align:start}
   .foot .wrap{grid-template-columns:1fr 1fr}
 }
+@media (max-width:960px){
+  .home .top .wrap,.home .top nav ul{gap:16px}
+  .tam{display:none}
+  .kisa{display:inline}
+}
 @media (max-width:860px){
   :root{--rw:min(112vw,540px)}
   .top nav{display:none}
@@ -228,5 +241,15 @@ code{font:600 .92em ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:an
   .coin{width:104px;height:66px;font-size:1.75rem}
   .toc{position:static;max-height:none}
 }
-@media (max-width:480px){.foot .wrap{grid-template-columns:1fr}}
+@media (max-width:480px){
+  .foot .wrap{grid-template-columns:1fr}
+  .home .top .wrap{gap:10px}
+  .dl{padding:7px 14px 9px}
+}
+@media (max-width:400px){
+  .home .brand{gap:8px;font-size:1.125rem}
+  .home .brand img{width:32px;height:32px}
+  .home .lang summary{padding-inline:9px}
+  .dl{padding-inline:10px;font-size:.875rem}
+}
 @media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
