@@ -129,6 +129,8 @@ a.plate:hover { filter: brightness(1.08); }
 .look { padding-block: var(--gap); background: linear-gradient(#8abbdd, #fbe2b2 58%, #ffd9a6); }
 .shots { display: flex; gap: 1.4rem; max-width: 78rem; margin: 2.4rem auto 0; padding: .4rem max(var(--pad), env(safe-area-inset-left)) 1rem; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--pad); }
 .shots li { flex: 1 0 0; min-width: 11.2rem; scroll-snap-align: start; }
+.store li { min-width: 13.4rem; } /* wider than the screens below: the words are in the picture */
+.store { --side: max(var(--pad), calc(50% - 39rem + var(--pad)), env(safe-area-inset-left)); max-width: none; padding-inline: var(--side); scroll-padding-inline: var(--side); } /* starts under the heading, runs to the edge of the screen */
 .shots img { width: 100%; border: 5px solid #fffaf0; border-radius: 18px; box-shadow: 0 8px 20px #34190b40; }
 .shots figcaption { margin-top: .9rem; font-weight: 700; line-height: 1.4; text-wrap: balance; }
 

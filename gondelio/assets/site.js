@@ -8,7 +8,6 @@ var PLAY_URL = "";
       a.className = "plate"; a.href = PLAY_URL; a.textContent = p.getAttribute("data-live");
       p.replaceWith(a);
     });
-    d.querySelectorAll("[data-before-launch]").forEach(function (e) { e.remove(); });
   }
 
   /* The gift stripe: a color puts another cloth on the balloon. */
